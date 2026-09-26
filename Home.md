@@ -16,6 +16,14 @@ Free, fast, private PDF tools that run entirely in your browser - compress, merg
 
 ## Technical Articles
 
+### [PDF Tools: Compare Features, Pricing, and Performance](https://github.com/niceyayale/ixpdf-web/wiki/pdf-tools-compare-features-pricing-and-performance)
+
+2026-09-26 | 
+
+[Read full article →](https://niceyayale.github.io/ixpdf-web/blog/pdf-tools-compare-features-pricing-and-performance.html)
+
+---
+
 ### [Merge PDF Files Online Free: A Complete Secure Guide](https://github.com/niceyayale/ixpdf-web/wiki/merge-pdf-files-online-free-a-complete-secure-guide)
 
 2026-09-24 | 
