@@ -14,6 +14,12 @@ Free, fast, private PDF tools that run entirely in your browser - compress, merg
 - No upload - files stay on your own device
 - Works offline once the page is loaded
 
+## Guides & References
+
+- **[iXPDF - Private PDF Tools FAQ](FAQ)** — This FAQ covers common questions about using iXPDF's browser-based PDF tools. All operations run locally on yo
+- **[iXPDF - Private PDF Tools — Glossary](Glossary)** — This glossary defines common terms and features found in iXPDF, a suite of [Free, fast, private PDF tools that
+- **[iXPDF - Private PDF Tools — Tools & Use Cases](Tools)** — iXPDF is a collection of browser-based utilities for working with PDF files. All processing is performed local
+
 ## Technical Articles
 
 ### [PDF Tools: Compare Features, Pricing, and Performance](https://github.com/niceyayale/ixpdf-web/wiki/pdf-tools-compare-features-pricing-and-performance)

@@ -7,6 +7,12 @@
 - [PDF Tools: Compare Features, Pricing, and Performance](https://github.com/niceyayale/ixpdf-web/wiki/pdf-tools-compare-features-pricing-and-performance)
 - [Merge PDF Files Online Free: A Complete Secure Guide](https://github.com/niceyayale/ixpdf-web/wiki/merge-pdf-files-online-free-a-complete-secure-guide)
 
+**Guides**
+
+- [iXPDF - Private PDF Tools FAQ](FAQ)
+- [iXPDF - Private PDF Tools — Glossary](Glossary)
+- [iXPDF - Private PDF Tools — Tools & Use Cases](Tools)
+
 **On this site**
 
 - [Website](https://ixpdf.com)
