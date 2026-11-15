@@ -20,6 +20,14 @@ Free, fast, private PDF tools that run entirely in your browser - compress, merg
 
 ## Technical Articles
 
+### [Comparing Top PDF Tools: Functionality, Use Cases, and Limitations](https://github.com/niceyayale/ixpdf-web/wiki/comparing-top-pdf-tools-functionality-use-cases-and-limitati)
+
+2026-11-10 | 
+
+[Read full article →](https://niceyayale.github.io/ixpdf-web/blog/comparing-top-pdf-tools-functionality-use-cases-and-limitati.html)
+
+---
+
 ### [PDF Tools: Compare Features, Pricing, and Performance](https://github.com/niceyayale/ixpdf-web/wiki/pdf-tools-compare-features-pricing-and-performance)
 
 2026-09-26 | 
