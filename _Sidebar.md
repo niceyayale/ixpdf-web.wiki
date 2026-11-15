@@ -4,6 +4,7 @@
 
 **Articles**
 
+- [Comparing Top PDF Tools: Functionality, Use Cases, and Limitations](https://github.com/niceyayale/ixpdf-web/wiki/comparing-top-pdf-tools-functionality-use-cases-and-limitati)
 - [PDF Tools: Compare Features, Pricing, and Performance](https://github.com/niceyayale/ixpdf-web/wiki/pdf-tools-compare-features-pricing-and-performance)
 - [Merge PDF Files Online Free: A Complete Secure Guide](https://github.com/niceyayale/ixpdf-web/wiki/merge-pdf-files-online-free-a-complete-secure-guide)
 
