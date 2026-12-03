@@ -165,7 +165,7 @@ A: Yes. Adobe Acrobat's free trial allows password protection. pdftk can add pas
 
 ## About iXPDF - Private PDF Tools
 
-Free, fast, private PDF tools that run entirely in your browser - compress, merge, split, convert and edit locally
+Free, fast, private PDF tools that run entirely in your browser - Compress, merge, split, convert, and edit PDFs locally
 
 ## Links
 
